@@ -1,0 +1,21 @@
+---
+const socialMedia = [
+    {name:"Email",url:"",path:"/social/email.svg"},
+    {name:"Linkedin",url:"",path:"/social/linkedin.svg"},
+    {name:"Github",url:"",path:"/social/github.svg"},
+    {name:"Instagram",url:"",path:"/social/instagram.svg"},
+]
+---
+
+
+<section class="flex gap-4">
+    {
+        socialMedia.map(
+            social => (
+                <a class="w-10 border-2 border-zinc-200 rounded-md p-2" href={social.url}>
+                    <img class="size-full object-cover" src={social.path} alt={social.name + " link"}/>
+                </a>
+            )
+        )
+    }
+</section>

@@ -1,0 +1,21 @@
+---
+const navbarLinks = [
+    {name:"About me",url:"#about-me"},
+    {name:"Projects",url:"#about-me"},
+    {name:"Experience",url:"#about-me"},
+    {name:"Contact",url:"#about-me"},
+]
+---
+
+<nav class="flex justify-center items-center w-full p-6">
+    <ul class="flex justify-around items-center gap-6">
+        {
+            navbarLinks.map(link => (
+                <li>
+                        <a class="font-semibold bg-zinc-700 p-3 rounded-md">{link.name}</a>
+
+                </li>
+            ))
+        }
+    </ul>
+</nav>

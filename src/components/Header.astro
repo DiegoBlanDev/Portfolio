@@ -1,0 +1,17 @@
+---
+import SocialMedia from "./SocialMedia.astro";
+---
+
+<header class="box-border w-full flex flex-col gap-6 items-center justify-center p-4 pt-10">
+    <img  class="rounded-full object-cover aspect-square size-52 border-2 bg-zinc-200" src="./placeholder.webp"/>
+    <section class="text-zinc-100 flex flex-col items-center justify-center gap-2">
+        <h1 class="text-3xl font-bold">Hi, I'm <span class="text-emerald-400">Diego</span>. I build things for the <span class="text-cyan-400">web.</span></h1>
+        <div class="flex gap-2 justify-around items-center">
+            <p class="font-semibold text-xl text-zinc-300">Engineer</p>
+            <p class="font-bold">|</p>
+            <p class="font-semibold text-xl text-zinc-300">Web developer</p>
+        </div>
+    </section>
+    <SocialMedia/>
+    <p class="text-2xl font-semibold text-zinc-400 underline">Estado de México, México</p>
+</header>
